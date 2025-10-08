@@ -10,6 +10,20 @@
 !.yarn/releases
 !.yarn/versions
 
+# Environment files with sensitive API keys
+.env
+.env.local
+.env.production
+backend/.env
+
+# Python backend
+backend/venv/
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+backend/uploads/
+backend/outputs/
+
 # testing
 /coverage
 
